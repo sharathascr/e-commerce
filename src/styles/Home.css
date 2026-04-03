@@ -1,0 +1,30 @@
+.home-container {
+  padding: 20px;
+}
+
+.products-per-page-section {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.products-state-message {
+  text-align: center;
+  color: #616161;
+  font-size: 16px;
+  padding: 40px 0;
+}
+
+@media (min-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

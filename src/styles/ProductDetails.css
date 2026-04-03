@@ -1,0 +1,29 @@
+.product-details-section {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+.product-details-section .product-details-image{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.product-details-section .product-details-info{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+}
+.product-details-section .add-to-cart-button{
+    width: 150px;
+    padding: 10px;
+    background-color: #ff9f00; /* Flipkart style orange */
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}

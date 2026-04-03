@@ -1,0 +1,88 @@
+/* Container */
+.signin-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+/* Card */
+.signin-form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.signin-section h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Inputs */
+.signin-form input {
+  padding: 10px;
+  font-size: 14px;
+
+  border: 1px solid #ccc;
+  border-radius: 6px;
+
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Input focus */
+.signin-form input:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.1);
+}
+
+/* Error message */
+.error-message {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: -10px;
+}
+
+/* Button */
+.signin-form button {
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+
+  background-color: #1976d2;
+  color: #fff;
+
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Hover */
+.signin-form button:hover {
+  background-color: #1565c0;
+}
+
+/* Click effect */
+.signin-form button:active {
+  transform: scale(0.97);
+}
+
+/* Disabled state */
+.signin-form button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
